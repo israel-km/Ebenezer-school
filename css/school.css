@@ -1,0 +1,70 @@
+:root{--red:#c8202f;--navy:#0d2463;--blue:#1746a2}
+.home-hero{background:var(--navy);color:#fff;padding:110px 0;border-bottom:8px solid var(--red)}
+.home-hero h1{color:#fff;max-width:800px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px;margin:24px 0}
+.card{border:1px solid var(--line);border-top:4px solid var(--blue);border-radius:10px;padding:24px;background:#fff}
+.price{font-size:2rem;font-weight:700;color:var(--red)}
+.notice{border-left:5px solid var(--red);background:#fdf0f1;padding:14px 18px;font-weight:600}
+.todo{display:inline-block;border:1px dashed #9a6b00;background:#fff8e5;color:#664700;border-radius:6px;padding:3px 9px;font-size:.85rem}
+.photo{min-height:200px;display:grid;place-items:center;text-align:center;padding:20px;background:#eef1f8;border:2px dashed #aab4cf;border-radius:10px;color:#4a5578;margin:16px 0}
+.school-history{background:linear-gradient(180deg,#f8f5ee 0,#fff 78%)}
+.school-history-heading{max-width:760px;margin:0 auto 42px;text-align:center}
+.school-history-heading h1{font-size:clamp(2.5rem,5vw,4.2rem)}
+.school-history-heading>p:last-child{max-width:680px;margin-inline:auto;color:var(--muted)}
+.history-gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;align-items:stretch}
+.history-card{margin:0;overflow:hidden;border:1px solid #e7e9ef;border-radius:18px;background:#fff;box-shadow:0 12px 30px #0d24630d;transition:transform .25s,box-shadow .25s}
+.history-card:hover{transform:translateY(-5px);box-shadow:0 20px 38px #0d24631b}
+.history-card img{display:block;width:100%;height:250px;object-fit:cover}
+.history-card figcaption{padding:20px 22px 23px}
+.history-card figcaption span{display:block;margin-bottom:8px;color:var(--red);font-size:.7rem;font-weight:800;letter-spacing:.11em;text-transform:uppercase}
+.history-card figcaption strong{display:block;color:var(--navy);font-family:Fraunces,Georgia,serif;font-size:1.25rem;line-height:1.2}
+.program-card h2{font-size:1.8rem;margin:0 0 14px}
+.program-card h3{margin-top:24px}
+.program-card ul{padding-left:20px;color:var(--muted);font-size:.9rem}
+.program-card li{padding:5px 0}
+.curriculum-source{margin-top:26px;color:var(--muted);font-size:.84rem;text-align:center}
+.curriculum-source a{color:var(--blue);font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.director{display:grid;grid-template-columns:minmax(220px,320px) 1fr;gap:48px;align-items:center;max-width:980px;margin:0 auto}
+.director-heading{text-align:center;margin-bottom:38px}
+.director-portrait{margin:0;overflow:hidden;border-radius:20px;background:#fff;box-shadow:0 16px 38px #0d24631a}
+.director-portrait img{display:block;width:100%;height:390px;object-fit:cover;object-position:center 25%}
+.director-portrait figcaption{padding:14px 18px;color:var(--navy);font-weight:700;text-align:center}
+.director-message blockquote{margin:0;padding:0;color:#34405a;font-family:Fraunces,Georgia,serif;font-size:clamp(1.25rem,2vw,1.65rem);line-height:1.55}
+.director-signature{margin:24px 0 0;color:var(--muted);line-height:1.8}
+.director-signature strong{color:var(--navy)}
+.form-card{max-width:640px;margin-top:28px}
+.hp{position:absolute;left:-9999px}
+.brand img{flex:none}
+.brand>img{width:44px;height:44px;object-fit:cover;border-radius:8px;border:1px solid #e4e8f1}
+.main-nav{gap:18px}
+.foot{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:30px;padding:48px 0 20px}
+.foot nav{display:grid;grid-template-columns:1fr 1fr;align-content:start}
+.site-footer{background:var(--navy);color:#fff}.site-footer .brand-text strong,.site-footer .brand-text small{color:#fff}
+.to-top{position:fixed;right:18px;bottom:18px;width:44px;height:44px;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center}
+a:focus-visible,button:focus-visible{outline:3px solid #f2b300;outline-offset:2px}
+@media(max-width:1100px){
+.hamburger{display:block}
+.main-nav{display:none;position:absolute;top:76px;left:0;right:0;height:auto;background:#fff;flex-direction:column;align-items:stretch;padding:10px 22px;box-shadow:var(--shadow)}
+.main-nav.open{display:flex}.main-nav a{height:auto;padding:10px 0}}
+@media(max-width:900px){.history-gallery{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){.director{grid-template-columns:1fr;gap:26px;max-width:440px}.director-portrait img{height:440px}.history-gallery{grid-template-columns:1fr}.history-card img{height:230px}.school-history-heading{margin-bottom:30px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* 3D school experience */
+.home-hero-3d{position:relative;min-height:610px;overflow:hidden;padding:78px 0;background:radial-gradient(circle at 78% 30%,#315fa7 0,#102b69 32%,#091b43 68%,#07152f 100%)}
+.hero-grid-glow{position:absolute;inset:0;opacity:.25;background-image:linear-gradient(#ffffff16 1px,transparent 1px),linear-gradient(90deg,#ffffff16 1px,transparent 1px);background-size:46px 46px;transform:perspective(600px) rotateX(58deg) scale(1.5) translateY(28%);transform-origin:center bottom;mask-image:linear-gradient(to bottom,transparent 10%,#000 75%)}
+.hero-layout{position:relative;z-index:2;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;min-height:454px}
+.hero-copy{position:relative;z-index:4}.hero-copy .eyebrow{color:#ff9a9f}.hero-copy h1{font-size:clamp(3.2rem,6vw,5.4rem);color:#fff;line-height:.98}.hero-copy>p:not(.eyebrow){max-width:570px;color:#dde7f7;font-size:1.08rem}.hero-actions{display:flex;gap:12px;margin-top:30px}
+.school-3d{position:relative;height:430px;perspective:900px;transform-style:preserve-3d}
+.orbit{position:absolute;border:1px solid #ffffff35;border-radius:50%;inset:35px 15px 15px 5px;transform:rotateX(68deg) rotateZ(-12deg);animation:orbitSpin 12s linear infinite}.orbit-two{inset:75px 40px 50px 30px;animation-direction:reverse;animation-duration:9s}
+.floating-badge{position:absolute;z-index:5;width:116px;padding:13px 14px;border:1px solid #ffffff38;border-radius:14px;background:#ffffff12;backdrop-filter:blur(12px);color:#fff;box-shadow:0 15px 30px #07152f66;transform-style:preserve-3d;animation:badgeFloat 5s ease-in-out infinite}.floating-badge span{display:block;font-family:Fraunces,serif;font-size:1.45rem;font-weight:700}.floating-badge small{display:block;font-size:.65rem;color:#cad6ec}.badge-one{left:-10px;top:95px}.badge-two{right:-10px;bottom:55px;animation-delay:-2s}
+.animated-school-logo{position:absolute;z-index:2;width:min(320px,74%);aspect-ratio:1;left:50%;top:50%;display:grid;place-items:center;transform:translate(-50%,-50%);perspective:900px}
+.animated-school-logo img{position:relative;z-index:1;display:block;width:100%;height:100%;object-fit:contain;border:8px solid #ffffff;border-radius:32px;background:#fff;box-shadow:0 30px 65px #02081970,0 0 0 1px #ffffff90;animation:logoHover 5s ease-in-out infinite;transform-style:preserve-3d}
+.logo-halo{position:absolute;inset:5%;border-radius:50%;background:#75a8ff55;filter:blur(38px);animation:haloPulse 4s ease-in-out infinite}
+.tilt-card-grid{perspective:1000px}.tilt-card{border:0;border-radius:18px;box-shadow:0 16px 38px #0d24630d;transform-style:preserve-3d;transition:transform .18s ease,box-shadow .25s ease}.tilt-card:hover{box-shadow:0 24px 48px #0d246322}.card-icon{width:58px;height:58px;display:grid;place-items:center;border-radius:16px;margin-bottom:20px;background:linear-gradient(145deg,#edf2ff,#cad8f5);font-size:1.55rem;transform:translateZ(28px)}.card-kicker{color:var(--red)!important;font-size:.68rem!important;text-transform:uppercase;letter-spacing:.1em;font-weight:800;margin:0 0 8px!important}.cards .card h3{font-size:1.55rem}.cards .card>p:not(.card-kicker){color:var(--muted)}
+.promise-grid{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:70px}.promise-copy h2{max-width:520px}.promise-copy>p:not(.eyebrow){color:var(--muted);max-width:520px}.promise-orbs{height:360px;position:relative}.promise-orb{position:absolute;width:190px;height:190px;border-radius:50%;display:flex;flex-direction:column;justify-content:center;align-items:center;color:#fff;text-align:center;box-shadow:inset -18px -20px 35px #07152f42,0 24px 40px #0d246322;animation:orbFloat 5s ease-in-out infinite}.promise-orb strong{font-family:Fraunces,serif;font-size:1.7rem}.promise-orb small{font-size:.72rem;margin-top:5px}.orb-red{background:linear-gradient(145deg,#f56a74,#ad1d2b);left:18px;top:120px}.orb-blue{background:linear-gradient(145deg,#4e78d4,#12327d);right:18px;top:25px;animation-delay:-1.5s}.orb-gold{background:linear-gradient(145deg,#ffd46d,#c78d20);left:48%;bottom:-10px;transform:translateX(-50%) scale(.78);animation-delay:-3s}
+.admissions-hero{position:relative;overflow:hidden;padding:82px 0;background:radial-gradient(circle at 82% 20%,#315fa7,#0d2463 52%,#07152f)}.admissions-hero h1{color:#fff;font-size:clamp(3rem,5vw,5rem);max-width:650px}.admissions-hero-grid{position:relative;z-index:2;display:grid;grid-template-columns:1fr .75fr;align-items:center;gap:60px}.admissions-hero-grid>div>p:not(.eyebrow){color:#dae4f5;max-width:560px;margin-bottom:25px}.admissions-hero .eyebrow{color:#ff9a9f}.admission-steps-3d{perspective:700px;display:grid;gap:13px;transform:rotateY(-8deg) rotateX(3deg)}.admission-step{display:flex;align-items:center;gap:16px;padding:18px 20px;border:1px solid #ffffff25;border-radius:16px;background:#ffffff12;backdrop-filter:blur(12px);color:#fff;box-shadow:0 18px 35px #07152f55;transform:translateZ(20px);transition:transform .25s}.admission-step:hover{transform:translateZ(35px) translateX(-8px)}.admission-step>span{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:var(--red);font-weight:800}.admission-step b,.admission-step small{display:block}.admission-step small{color:#becae1;margin-top:2px}
+@keyframes logoHover{0%,100%{transform:translateY(0) rotateX(3deg) rotateY(-7deg)}50%{transform:translateY(-13px) rotateX(-2deg) rotateY(7deg)}}@keyframes haloPulse{0%,100%{opacity:.5;transform:scale(.88)}50%{opacity:.95;transform:scale(1.08)}}@keyframes badgeFloat{0%,100%{transform:translateY(0) rotateY(-5deg)}50%{transform:translateY(-10px) rotateY(5deg)}}@keyframes orbitSpin{to{transform:rotateX(68deg) rotateZ(348deg)}}@keyframes orbFloat{0%,100%{margin-top:0}50%{margin-top:-12px}}
+@media(max-width:900px){.hero-layout{grid-template-columns:1fr  .8fr}.badge-one{left:-25px}.badge-two{right:-20px}.promise-grid{gap:30px}.promise-orbs{transform:scale(.9)}}
+@media(max-width:720px){.home-hero-3d{min-height:760px;padding:55px 0}.hero-layout{grid-template-columns:1fr}.hero-copy{text-align:center}.hero-copy>p:not(.eyebrow){margin-inline:auto}.hero-actions{justify-content:center}.school-3d{height:350px;margin-top:15px}.animated-school-logo{width:min(265px,68%)}.floating-badge{width:105px}.badge-one{left:0;top:65px}.badge-two{right:0}.promise-grid{grid-template-columns:1fr}.promise-orbs{height:330px;max-width:420px;width:100%;margin-inline:auto}.admissions-hero{padding:62px 0}.admissions-hero-grid{grid-template-columns:1fr;gap:38px}.admission-steps-3d{max-width:420px;width:100%}}
+@media(prefers-reduced-motion:reduce){.animated-school-logo img,.logo-halo,.floating-badge,.orbit,.promise-orb{animation:none!important}}
